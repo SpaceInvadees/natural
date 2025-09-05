@@ -1,0 +1,174 @@
+.title { 
+  text-align: center;
+  font-size: 500%;
+  text-shadow: 2px 2px darkgreen;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  color: black;
+  text-align: center;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  background-image: repeating-linear-gradient(90deg, #770088, #770088 16%, #004cff 16%, #004cff 33%, #028121 33%, #028121 50%, #ffee00 50%, #ffee00 67%, #ff8d00 67%, #ff8d00 84%, #e50000 84%, #e50000);
+  background-size: 101.5%;
+}
+
+.dropdown-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lgbtq {
+  width: 50%;
+}
+
+.white {
+  color: white;
+}
+
+/* The code below adds a black background-color and white text color for each section heading. */
+.section1 {
+  color:white;
+  text-align: center;
+  background-color: black;
+}
+
+.section2 {
+  color:white;
+  text-align: center;
+  background-color: black;
+  padding-left: 4px;
+}
+
+.section3 {
+  color:white;
+  text-align: center;
+  background-color: black;
+}
+
+.section4 {
+  color:white;
+  text-align: center;
+  background-color: black;
+}
+
+a:hover {
+  font-size: 110%;
+  animation-name: rainbow;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes rainbow {
+  0% {color: #ffd800;}
+  50% {color: #7902aa;}
+  100% {color: #ffd800;}
+}
+
+.text {
+  background-image: repeating-linear-gradient(90deg, #5bcefb, #f5a9b8, #ffffff, #f5a9b8, #5bcefb);
+  background-clip: text;
+  color: transparent;
+}
+
+li {
+  color: white;
+}
+
+h1 {
+  color:white;
+  margin: 0%;
+}
+
+p {
+  color: white;
+}
+
+.dropdown {
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  width: 100%;
+  margin-bottom: auto;
+  z-index: 100;
+  min-height: 55px;
+  padding: 0%;
+  margin: 0%;
+}
+
+.circle {
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(180deg, silver, red, orange, yellow, green, blue, indigo, violet, silver);
+  background-size: 400% 400%;
+  animation: rainbowText;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  border-radius: 100%;
+  justify-content: center;
+  margin: 0 10px;
+}
+
+#hol {
+  border: 2px solid #ffffff;
+}
+
+#ole {
+  border: 2px solid #ffffff;
+}
+
+.dropdown-start {
+  color: white;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.dropdown-stop {
+  color: white;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.dropdown-button {
+  padding: 10px 20px;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  max-width: fit-content;
+  align-items: center;
+  font-size: 16px;
+  justify-content: center;
+}
+
+.dropdown-button:hover {
+  background: linear-gradient(180deg, silver, red, orange, yellow, green, blue, indigo, violet, silver);
+  background-size: 400% 400%;
+  animation: rainbowText;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  background-clip: text;
+  color: transparent;
+  font-size: 125%;
+}
+
+@keyframes rainbowText { 
+  0% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+.back {
+  padding-top: 100px;
+}
