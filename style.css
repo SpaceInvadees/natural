@@ -21,51 +21,13 @@ body {
   align-items: center;
 }
 
-.lgbtq {
-  width: 50%;
-}
-
-.white {
-  color: white;
-}
-
-/* The code below adds a black background-color and white text color for each section heading. */
-.section1 {
-  color:white;
-  text-align: center;
-  background-color: black;
-}
-
-.section2 {
-  color:white;
-  text-align: center;
-  background-color: black;
-  padding-left: 4px;
-}
-
-.section3 {
-  color:white;
-  text-align: center;
-  background-color: black;
-}
-
-.section4 {
-  color:white;
-  text-align: center;
-  background-color: black;
-}
-
-a:hover {
-  font-size: 110%;
-  animation-name: rainbow;
-  animation-duration: 20s;
-  animation-iteration-count: infinite;
-}
-
 @keyframes rainbow {
-  0% {color: #ffd800;}
-  50% {color: #7902aa;}
-  100% {color: #ffd800;}
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 0%;
+  }
 }
 
 .text {
@@ -103,14 +65,26 @@ p {
 .circle {
   width: 45px;
   height: 45px;
-  background: linear-gradient(180deg, silver, red, orange, yellow, green, blue, indigo, violet, silver);
-  background-size: 400% 400%;
-  animation: rainbowText;
-  animation-duration: 5s;
-  animation-iteration-count: infinite;
+  background: linear-gradient(180deg, #ffffff, #ffffff 12.5%, #fdafc7 12.5%, #fdafc7 25%, #75d5eb 25%, #75d5eb 37.5%, #603814 37.5%, #603814 50%, #000000 50%, #000000 62.5%, #ffffff 62.5%, #ffffff 75%, #fdafc7 75%, #fdafc7 87.5%, #75d5eb 87.5%, #75d5eb);
+  background-size: 265% 265%;
+  animation: rainbowText 3s infinite linear;
   border-radius: 100%;
-  justify-content: center;
   margin: 0 10px;
+}
+
+.circ {
+  width: 45px;
+  height: 45px;
+  background-image: url("assets/images/AL(REAL).png");
+  background-size: 7vh 7vh;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 100%;
+  margin: 0 10px;
+}
+
+#ol {
+  border: 2px solid #ffffff;
 }
 
 #hol {
@@ -144,28 +118,29 @@ p {
   align-items: center;
   font-size: 16px;
   justify-content: center;
+  text-shadow: #ffffff;
+}
+
+a {
+  text-decoration: none;
+  color: white;
 }
 
 .dropdown-button:hover {
-  background: linear-gradient(180deg, silver, red, orange, yellow, green, blue, indigo, violet, silver);
-  background-size: 400% 400%;
-  animation: rainbowText;
-  animation-duration: 5s;
-  animation-iteration-count: infinite;
+  background: linear-gradient(90deg, #ffffff, #ffffff 12.5%, #fdafc7 12.5%, #fdafc7 25%, #75d5eb 25%, #75d5eb 37.5%, #603814 37.5%, #603814 50%, #000000 50%, #000000 62.5%, #ffffff 62.5%, #ffffff 75%, #fdafc7 75%, #fdafc7 87.5%, #75d5eb 87.5%, #75d5eb);
+  background-size: 270% 270%;
+  animation: rainbow 5s infinite linear;
   background-clip: text;
   color: transparent;
-  font-size: 125%;
+  font-size: 110%;
 }
 
 @keyframes rainbowText { 
   0% {
     background-position: 0% 0%;
   }
-  50% {
-    background-position: 0% 100%;
-  }
   100% {
-    background-position: 0% 0%;
+    background-position: 0% 100%;
   }
 }
 
